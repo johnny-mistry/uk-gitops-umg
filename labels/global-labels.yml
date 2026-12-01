@@ -10,6 +10,6 @@
   query: SELECT 1 FROM uptime WHERE days >30
   label_membership_type: dynamic
  - name: macOS beta testers
-  description: Hosts enrolled in beta program
-  label_membership_type: manual
-  hosts:
+    description: Hosts enrolled in beta program
+    label_membership_type: manual
+    hosts:
