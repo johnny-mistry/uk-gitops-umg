@@ -16,9 +16,9 @@
 # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
 name: "💻 Workstations"
 controls:
-    macos_updates:
-      deadline: "2026-12-30"
-      minimum_version: "26.0"
+  macos_updates:
+    deadline: "2026-12-30"
+    minimum_version: "26.0"
   setup_experience:
     ###########################################################
     # Configure the macOS setup experience
