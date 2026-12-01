@@ -16,6 +16,7 @@
 # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
 name: "💻 Workstations"
 controls:
+  enable_disk_encryption: true
   setup_experience:
     ###########################################################
     # Configure the macOS setup experience
@@ -84,7 +85,7 @@ controls:
   # Read more here:
   #   • https://fleetdm.com/guides/enforce-disk-encryption
   ###########################################################
-  # enable_disk_encryption: true
+
 
   ###########################################################
   # Managed OS updates
