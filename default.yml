@@ -12,6 +12,10 @@
 # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
 
 org_settings:
+  webhook_settings:
+    activities_webhook:
+        enable_activities_webhook: true
+        destination_url: https://universalmusic.com
   fleet_desktop:
     transparency_url: http://universalmusic.com
   org_info:
@@ -23,7 +27,7 @@ org_settings:
     # Read more:
     #   • https://fleetdm.com/docs/configuration/yaml-files#org-info
     ###########################################################
-    org_name: UMG
+    org_name: Univeral Music Group London
 
   server_settings:
     ###########################################################
