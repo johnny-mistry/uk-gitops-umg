@@ -15,7 +15,7 @@ org_settings:
   webhook_settings:
     activities_webhook:
         enable_activities_webhook: true
-        destination_url: https://universalmusic.com
+        destination_url: https://webhook.site/aa56f1ca-6723-4999-aaa2-37e07a97c81f
   fleet_desktop:
     transparency_url: http://universalmusic.com
   org_info:
